@@ -31,7 +31,7 @@ pipeline {
 	}
 	
 	post{
-	sucess{
+	success{
 	echo 'Build and deployment successful'
 	}
 	failure{
